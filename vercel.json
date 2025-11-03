@@ -1,0 +1,15 @@
+{
+    
+    "routes": [
+        {
+            "src": "/(.*)",
+           "use": "@vercel/python"
+        }
+    ],
+    "builds": [
+        {
+            "src": "/c.*)",
+            "dest": "api/main.py"
+        }
+    ]
+}
